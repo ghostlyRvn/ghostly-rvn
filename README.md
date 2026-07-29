@@ -37,6 +37,7 @@ dist/tokens.resolved.json ← flat resolved tokens (all themes) for other genera
 dist/iterm/               ← .itermcolors, one per theme
 dist/zed/ghostly-rvn.json ← Zed theme family (all themes)
 dist/nvim/colors/         ← Neovim Lua colorschemes, one per theme
+dist/ghostty/             ← Ghostty theme files, one per theme
 preview/{index,halo,ember}.html ← a live preview per theme (index = Spectre)
 ```
 
@@ -69,6 +70,14 @@ pick `dist/iterm/ghostly-rvn-<theme>.itermcolors`, then select it from the same 
 :colorscheme ghostly-rvn-spectre    " or -halo / -ember
 ```
 
+**Ghostty** — copy `dist/ghostty/*` into your Ghostty themes directory
+(`~/.config/ghostty/themes/` on Linux/BSD, `~/Library/Application Support/com.mitchellh.ghostty/themes/`
+on macOS), then set the theme in your config:
+
+```ini
+theme = ghostly-rvn-spectre    # or -halo / -ember
+```
+
 ## Roadmap
 
 - [x] Design tokens + live preview
@@ -76,4 +85,5 @@ pick `dist/iterm/ghostly-rvn-<theme>.itermcolors`, then select it from the same 
 - [x] `generators/iterm.mjs` → `.itermcolors`
 - [x] `generators/zed.mjs` → Zed theme family
 - [x] `generators/neovim.mjs` → Neovim Lua colorschemes
+- [x] `generators/ghostty.mjs` → Ghostty theme files
 - [ ] `site/` — the personal website, consuming the same tokens

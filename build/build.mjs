@@ -17,6 +17,7 @@ import { dirname, resolve } from "node:path";
 import genIterm from "../generators/iterm.mjs";
 import genZed from "../generators/zed.mjs";
 import genNeovim from "../generators/neovim.mjs";
+import genGhostty from "../generators/ghostty.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -312,6 +313,7 @@ const targets = [
   ["iTerm2", genIterm],
   ["Zed", genZed],
   ["Neovim", genNeovim],
+  ["Ghostty", genGhostty],
 ];
 const written = [];
 for (const [, gen] of targets)

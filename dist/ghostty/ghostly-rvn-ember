@@ -1,0 +1,27 @@
+# Ghostly RVN — Ember (light)
+# warm parchment; amber-led with a cool teal counterpoint
+# Generated from tokens/palette.json. Do not edit by hand.
+
+palette = 0=#2a2017
+palette = 1=#e83b62
+palette = 2=#3f9a3a
+palette = 3=#cf7a1c
+palette = 4=#2553c0
+palette = 5=#b81f6a
+palette = 6=#0f8a96
+palette = 7=#917458
+palette = 8=#6f5640
+palette = 9=#ff5277
+palette = 10=#57c04a
+palette = 11=#ff9e3d
+palette = 12=#3b6fe0
+palette = 13=#7c5cde
+palette = 14=#22b8c4
+palette = 15=#4a3826
+
+background = #fcf7ec
+foreground = #4a3826
+cursor-color = #cf7a1c
+cursor-text = #fcf7ec
+selection-background = #dcc9a4
+selection-foreground = #4a3826
